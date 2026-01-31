@@ -1,0 +1,38 @@
+@import "tailwindcss";
+@keyframes fadeIn {
+  0% { opacity: 0; transform: translateY(20px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+.animate-fadeIn {
+  animation: fadeIn 1s ease forwards;
+}
+.animate-fadeIn.delay-200 { animation-delay: 0.2s; }
+.animate-fadeIn.delay-400 { animation-delay: 0.4s; }
+/* PDF-specific layout adjustments */
+.pdf-layout .flex {
+  flex-direction: row !important;
+}
+
+.pdf-layout .grid {
+  grid-template-columns: repeat(3, 1fr) !important;
+}
+
+.pdf-layout .truncate {
+  overflow: visible !important;
+  text-overflow: unset !important;
+  white-space: normal !important;
+}
+
+.pdf-layout h1, 
+.pdf-layout h2, 
+.pdf-layout p {
+  font-size: inherit !important;
+}
+
+/* Optional: adjust padding for PDF */
+.pdf-layout .p-4, 
+.pdf-layout .p-6, 
+.pdf-layout .p-8, 
+.pdf-layout .p-10 {
+  padding: 10px !important;
+}
